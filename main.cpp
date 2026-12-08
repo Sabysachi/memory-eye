@@ -107,7 +107,7 @@ int main() {
             runOptimalSimulator();
         }
         else if (choice == 10) {
-            //runContiguousAllocation();
+            runContiguousAllocation();
         }
         else {
             cout << RED << "Invalid option! Try again.\n" << RESET;
