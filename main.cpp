@@ -104,7 +104,7 @@ int main() {
             sim.printStats();
         }
         else if (choice == 9) {
-            //runOptimalSimulator();
+            runOptimalSimulator();
         }
         else if (choice == 10) {
             //runContiguousAllocation();
